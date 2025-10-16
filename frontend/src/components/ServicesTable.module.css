@@ -1,0 +1,136 @@
+/* src/components/ServicesTable.module.css */
+
+/* Весь блок с услугами */
+.servicesBlock {
+  
+}
+
+/* Внутренний контейнер (светлее) */
+.servicesContainer {
+  background-color: #fffcf5;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Заголовок */
+.title {
+  margin: 0 0 20px 0;
+  font-size: 24px;
+  color: #333;
+  text-align: center;
+}
+
+/* Вкладки */
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #ffe8b3;
+}
+
+.tabButton {
+  padding: 8px 20px;
+  border: none;
+  border-radius: 6px;
+  background-color: #fff0c2;
+  color: #5a4a00;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.tabButton:hover {
+  background-color: #ffe8a0;
+}
+
+.tabButton.active {
+  background-color: #ffd84d;
+  color: #333;
+  font-weight: bold;
+}
+
+/* Поиск */
+.searchLabel {
+  display: block;
+  margin-bottom: 12px;
+  font-weight: 500;
+  color: #5a4a00;
+}
+
+.searchInput {
+  width: 100%;
+  max-width: 400px;
+  padding: 10px 12px;
+  border: 1px solid #ffd84d;
+  border-radius: 8px;
+  background-color: white;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.searchInput:focus {
+  outline: none;
+  border-color: #ffb700;
+  box-shadow: 0 0 0 2px rgba(255, 183, 0, 0.2);
+}
+
+.clearButton {
+  margin-left: 8px;
+  padding: 6px 12px;
+  background-color: #ffe8a0;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* Список услуг (вместо таблицы) */
+.servicesList {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+}
+
+.serviceRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-bottom: 8px;
+  background-color: white;
+}
+
+.serviceRow:hover {
+  background-color: #fff4d9; /* при наведении — темнее */
+}
+
+.breedCell {
+  font-weight: 600;
+  color: #5a4a00;
+  flex: 0 0 40%;
+}
+
+.titleCell {
+  color: #333;
+  flex: 0 0 40%;
+}
+
+.priceCell {
+  color: #d35400;
+  font-weight: bold;
+  flex: 0 0 20%;
+  text-align: right;
+}
+
+/* Сообщение, если услуг нет */
+.noServices {
+  text-align: center;
+  color: #888;
+  padding: 20px;
+  font-style: italic;
+}
